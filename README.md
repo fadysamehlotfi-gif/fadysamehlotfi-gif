@@ -11,7 +11,6 @@ Looking for a mobile development internship (summer 2027).
 
 **[Airport Management System](https://github.com/fadysamehlotfi-gif/airport-management-system)** — a C++ console application built on my own data structures: stack, queue, circular linked list and a binary search tree, with flight booking, cancellation, undo and passenger search.
 
-**Web coursework** — a semantic HTML course catalogue, a responsive landing page and a Flexbox/Grid layout project.
 
 ## Tools
 
